@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0"/>
+  <title>AI PROJECT</title>
+</head>
+
+<body>
+
+    
+      <br><br>
+      <h1 style="color: #5c5cc2 ; font-size: xxx-large" >HATE SPEECH DETECTION</h1>
+            <label for="first_name" style="font-size: larger"><b>input sentence below</b></label>
+            <br>
+            <br />
+          <input placeholder="Enter your sentence here" id="uinput" type="text" size="60">
+            <br>
+            <br />
+          <button onclick="sendInput()" style="color: #033100 ; background-color: aliceblue" >CHECK</button>
+          <p id="pred"></p>
+
+    <br><br>
+  <script>
+  async function sendInput() {
+            const input = document.getElementById('uinput').value;
+            const response = await fetch('http://localhost:5000/api', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ input: input })
+            });
+            const data = await response.json();
+            document.getElementById('pred').innerText = data.response;
+        }
+  </script>
+  </body>
+</html>
