@@ -113,7 +113,7 @@ Ensure you have **Python 3.9+** and **pip** installed on your system.
 
 ### 2. Clone the Repository
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/hate-speech-detector.git
+git clone [https://github.com/](https://github.com/)Abhinav-M8/hate-speech-detector.git
 cd hate-speech-detector
 ```
 
