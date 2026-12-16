@@ -31,6 +31,7 @@ Online platforms face an overwhelming volume of user-generated content, making m
 - **Hate Speech:** Targeted, discriminatory, or dehumanizing language aimed at protected identity traits (race, religion, ethnicity, gender, nationality, disability, etc.).
 - **Offensive Language:** Rude, profane, or aggressive language that does not constitute identity-based hate speech.
 - **Neutral / Acceptable Speech:** Safe, non-harmful everyday communication.
+<img width="959" height="509" alt="Screenshot 2026-12-16 195017" src="https://github.com/user-attachments/assets/9492de1f-283d-4ec1-a6ef-b9dfcc1611eb" />
 
 ---
 
