@@ -162,7 +162,7 @@ Peer user-testing highlighted key challenges inherent to classical n-gram NLP mo
 
 ## 🤝 Team & Acknowledgments
 
-- **Project Lead & Full-Stack / ML Developer:** [Abhinav Virupaksha Marvi](https://github.com/<Abhinav-M8>) — Architecture, Python ML pipeline, `pickle` integration, HTML/CSS web interface, and desktop app packaging.
+- **Project Lead & Full-Stack / ML Developer:** [Abhinav Virupaksha Marvi](https://github.com/Abhinav-M8) — Architecture, Python ML pipeline, `pickle` integration, HTML/CSS web interface, and desktop app packaging.
 - **Faculty Mentor:** Ms. Veena Hegde (AI Subject Teacher, Delhi Public School, Hyderabad)
 - **Project Teammates:** Adhya Misra, Isha Reddy Baddam, Ruhaan Chaudhary, and Nadella Suryakumari (Research, Data Curation, User Testing, Documentation, and Presentation).
 
